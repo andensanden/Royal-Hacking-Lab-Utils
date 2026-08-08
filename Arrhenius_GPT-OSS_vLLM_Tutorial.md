@@ -178,7 +178,8 @@ tail -f vllm-out/vllm.out vllm-out/vllm.err
 ```
 
 Loading a 120B-parameter MoE model across 4 GPUs takes a few minutes. You're waiting for a line like
-`Uvicorn running on...` or `Application startup complete`.
+`Uvicorn running on...`, `[launcher.py:46] Route: /inference/v1/generate, Methods: POST
+` or `Application startup complete`.
 
 ## Step 12 — Tunnel to the serving node
 
